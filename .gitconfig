@@ -1,0 +1,6 @@
+[user]
+	name = Ariadna Jara
+	email = ariadna-jara@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
